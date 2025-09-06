@@ -1,18 +1,18 @@
-"D:\Desktop\color_led\src\I2c_slave_interrupt.c"
+"D:\Desktop\bcl\bricks_color_led\src\src\I2c_slave_interrupt.c"
 -std=c99
 -ferror-limit=0
 -I
-D:\Desktop\color_led\EWSTM8\..\inc
+D:\Desktop\bcl\bricks_color_led\src\EWSTM8\..\inc
 -I
-D:\Desktop\color_led\EWSTM8\..\STM8S_StdPeriph_Driver\inc
+D:\Desktop\bcl\bricks_color_led\src\EWSTM8\..\STM8S_StdPeriph_Driver\inc
 -I
 D:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\stm8\inc
 -I
 D:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\stm8\inc\c
 -I
-D:\Desktop\color_led\inc
+D:\Desktop\bcl\bricks_color_led\src\inc
 -I
-D:\Desktop\color_led\STM8S_StdPeriph_Driver\inc
+D:\Desktop\bcl\bricks_color_led\src\STM8S_StdPeriph_Driver\inc
 -D__CHAR_BITS__=8
 -D__CHAR_MAX__=0xff
 -D__CHAR_MIN__=0

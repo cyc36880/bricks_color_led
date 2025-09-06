@@ -1,18 +1,18 @@
-"C:\Users\Mr.Li\Desktop\动力套装测试程序\color_led\STM8S_StdPeriph_Driver\src\stm8s_adc1.c"
+"D:\Desktop\bcl\bricks_color_led\src\STM8S_StdPeriph_Driver\src\stm8s_adc1.c"
 -std=c99
 -ferror-limit=0
 -I
-C:\Users\Mr.Li\Desktop\动力套装测试程序\color_led\EWSTM8\..\inc
+D:\Desktop\bcl\bricks_color_led\src\EWSTM8\..\inc
 -I
-C:\Users\Mr.Li\Desktop\动力套装测试程序\color_led\EWSTM8\..\STM8S_StdPeriph_Driver\inc
+D:\Desktop\bcl\bricks_color_led\src\EWSTM8\..\STM8S_StdPeriph_Driver\inc
 -I
-D:\IAR Systems\Embedded Workbench 8.0\stm8\inc
+D:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\stm8\inc
 -I
-D:\IAR Systems\Embedded Workbench 8.0\stm8\inc\c
+D:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\stm8\inc\c
 -I
-C:\Users\Mr.Li\Desktop\动力套装测试程序\color_led\inc
+D:\Desktop\bcl\bricks_color_led\src\inc
 -I
-C:\Users\Mr.Li\Desktop\动力套装测试程序\color_led\STM8S_StdPeriph_Driver\inc
+D:\Desktop\bcl\bricks_color_led\src\STM8S_StdPeriph_Driver\inc
 -D__CHAR_BITS__=8
 -D__CHAR_MAX__=0xff
 -D__CHAR_MIN__=0
@@ -258,8 +258,8 @@ C:\Users\Mr.Li\Desktop\动力套装测试程序\color_led\STM8S_StdPeriph_Driver
 -D__EDG_ANSIC=1
 -D__EDG_CPP11_IL_EXTENSIONS_SUPPORTED=1
 -DSTM8S003=1
--D_DLIB_CONFIG_FILE_HEADER_NAME="D:\IAR Systems\Embedded Workbench 8.0\stm8\LIB\dlstm8smf.h"
--D_DLIB_CONFIG_FILE_STRING="D:\\IAR Systems\\Embedded Workbench 8.0\\stm8\\LIB\\dlstm8smf.h"
+-D_DLIB_CONFIG_FILE_HEADER_NAME="D:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\stm8\LIB\dlstm8smf.h"
+-D_DLIB_CONFIG_FILE_STRING="D:\\Program Files (x86)\\IAR Systems\\Embedded Workbench 8.0\\stm8\\LIB\\dlstm8smf.h"
 -D__VERSION__="IAR C/C++ Compiler V3.10.1.201 for STM8"
 -D__CODE_MEMORY_LIST1__()=__CODE_MEM_HELPER1__(__code, 0 )
 -D__CODE_MEMORY_LIST2__(_P1)=__CODE_MEM_HELPER2__(__code, 0 ,  _P1 )

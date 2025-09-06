@@ -25,7 +25,7 @@ if not "%~1" == "" goto debugFile
 
 @echo on 
 
-"D:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\common\bin\cspybat" -f "D:\Desktop\color_led\EWSTM8\settings\I2C_Slave2.Debug.general.xcl" --backend -f "D:\Desktop\color_led\EWSTM8\settings\I2C_Slave2.Debug.driver.xcl" 
+"D:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\common\bin\cspybat" -f "D:\Desktop\bcl\bricks_color_led\src\EWSTM8\settings\I2C_Slave2.Debug.general.xcl" --backend -f "D:\Desktop\bcl\bricks_color_led\src\EWSTM8\settings\I2C_Slave2.Debug.driver.xcl" 
 
 @echo off 
 goto end 
@@ -34,7 +34,7 @@ goto end
 
 @echo on 
 
-"D:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\common\bin\cspybat" -f "D:\Desktop\color_led\EWSTM8\settings\I2C_Slave2.Debug.general.xcl" "--debug_file=%~1" --backend -f "D:\Desktop\color_led\EWSTM8\settings\I2C_Slave2.Debug.driver.xcl" 
+"D:\Program Files (x86)\IAR Systems\Embedded Workbench 8.0\common\bin\cspybat" -f "D:\Desktop\bcl\bricks_color_led\src\EWSTM8\settings\I2C_Slave2.Debug.general.xcl" "--debug_file=%~1" --backend -f "D:\Desktop\bcl\bricks_color_led\src\EWSTM8\settings\I2C_Slave2.Debug.driver.xcl" 
 
 @echo off 
 :end
